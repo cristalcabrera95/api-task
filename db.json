@@ -1,0 +1,76 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Revisar correo del equipo",
+      "description": "Responder pendientes de esta semana.",
+      "category": "trabajo",
+      "priority": "alta",
+      "status": "pending",
+      "due": "2025-06-01"
+    },
+    {
+      "id": 2,
+      "title": "Estudiar para el examen de programación",
+      "description": "Repasar manipulación del DOM y eventos jQuery.",
+      "category": "estudio",
+      "priority": "alta",
+      "status": "progress",
+      "due": "2025-06-03"
+    },
+    {
+      "id": 3,
+      "title": "Hacer ejercicio 30 minutos",
+      "description": "Cardio o caminata en el parque.",
+      "category": "salud",
+      "priority": "media",
+      "status": "done",
+      "due": ""
+    },
+    {
+      "id": 4,
+      "title": "Llamar al médico para cita",
+      "description": "",
+      "category": "salud",
+      "priority": "media",
+      "status": "pending",
+      "due": ""
+    },
+    {
+      "id": 5,
+      "title": "Leer capítulos 4 y 5 del libro",
+      "description": "Continuar con el libro de diseño de sistemas.",
+      "category": "personal",
+      "priority": "baja",
+      "status": "pending",
+      "due": "2025-06-10"
+    },
+    {
+      "id": 6,
+      "title": "Preparar presentación del proyecto",
+      "description": "Incluir capturas de pantalla y demo en vivo.",
+      "category": "estudio",
+      "priority": "alta",
+      "status": "pending",
+      "due": "2025-06-05"
+    },
+    {
+      "id": 7,
+      "title": "Comprar despensa de la semana",
+      "description": "Frutas, verduras y proteínas.",
+      "category": "personal",
+      "priority": "media",
+      "status": "pending",
+      "due": "2025-05-25"
+    },
+    {
+      "id": 8,
+      "title": "Actualizar el CV",
+      "description": "Agregar el proyecto TaskFlow al portafolio.",
+      "category": "trabajo",
+      "priority": "media",
+      "status": "pending",
+      "due": "2025-06-07"
+    }
+  ]
+}
